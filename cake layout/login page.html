@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cherry Cake Login</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      background-color: #f5deb3; /* light cream */
+      font-family: Arial, sans-serif;
+    }
+    .top-bar {
+      background-color: #8b4513;
+      color: #fff;
+      text-align: center;
+      padding: 5px;
+      font-size: 14px;
+    }
+    .navbar {
+      background-color: #f5deb3;
+      border-bottom: 2px solid #000; /* black separation line */
+    }
+    .navbar-brand img {
+      height: 40px;  /* adjust size */
+      margin-right: 8px;
+    }
+    .login-card {
+      background: #f5deb3;
+      padding: 20px;
+      border-radius: 8px;
+      width: 100%;
+    }
+    .login-btn {
+      background-color: #6b5f34;
+      color: #fff;
+    }
+    .login-btn:hover {
+      background-color: #5a4c2c;
+      color: #fff;
+    }
+    .login-container {
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .cake-images img {
+      max-width: 100%;
+      margin-bottom: 20px;
+      border-radius: 8px;
+    }
+    .social-login i {
+      font-size: 22px;
+      margin: 0 8px;
+      cursor: pointer;
+    }
+    .social-login i.fa-facebook {
+      color: #3b5998;
+    }
+    .social-login i.fa-google {
+      color: #db4437;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .login-container {
+        flex-direction: column;
+        text-align: center;
+      }
+      .cake-images {
+        margin-bottom: 20px;
+      }
+      .login-card {
+        max-width: 100%;
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    Welcome To Our Shop. Kindly Note, Currently We Delivery To All Location!. Thank You For Your Love And Support.
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <!-- Logo + Brand -->
+      <a class="navbar-brand d-flex align-items-center fw-bold text-danger" href="#">
+        <img src="cake-logo.jpg" alt="Logo"> <!-- Replace with your logo -->
+    
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="Product1.html">PRODUCTS</a></li>
+          <li class="nav-item"><a class="nav-link" href="About Us .html">ABOUT US</a></li>
+          <li class="nav-item"><a class="nav-link" href="log-spl cakes.html">SPECIAL CAKES</a></li>
+          <li class="nav-item"><a class="nav-link" href="snacksitem.html">SNACKS</a></li>
+          <li class="nav-item"><a class="nav-link" href="Contact us.html">CONTACT US</a></li>
+        </ul>
+        <form class="d-flex me-3">
+          <input class="form-control form-control-sm me-2" type="search" placeholder="Search">
+          <button class="btn btn-sm btn-outline-dark" type="submit"><i class="fa fa-search"></i></button>
+        </form>
+      <a href="login page.html" ><i class="fa fa-user me-3"></i></a>
+      <a href="input.html" ><i class="fa fa-shopping-cart"></i></a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="container login-container">
+    <div class="row w-100 align-items-center">
+      <!-- Left Side Cakes -->
+      <div class="col-md-6 cake-images text-center">
+        <img src="cakes-removebg-preview - Copy.png" alt="Cake 1">
+        <img src="CAKE_F4-removebg-preview - Copy - Copy - Copy - Copy - Copy.png" alt="Cake 2">
+        
+        <img src="cakes4-removebg-preview - Copy.png" alt="Cake 3">
+      </div>
+
+      <!-- Right Side Login -->
+      <div class="col-md-6 d-flex justify-content-center">
+        <div class="login-card">
+          <h3 class="fw-bold">Login</h3>
+          <p>New To This Site? <a href="#">Sign Up</a></p>
+
+          <form>
+            <div class="mb-3">
+              <label>Email</label>
+              <input type="email" class="form-control border-0 border-bottom bg-transparent">
+            </div>
+            <div class="mb-3">
+              <label>Password</label>
+              <input type="password" cla
+              ss="form-control border-0 border-bottom bg-transparent">
+              <a href="#" class="small">forgot password?</a>
+            </div>
+            <button type="submit" class="btn login-btn w-100">Login</button>
+          </form>
+
+          <div class="text-center my-3">or login with</div>
+          <div class="social-login text-center">
+            <i class="fab fa-google"></i>
+            <i class="fab fa-facebook"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

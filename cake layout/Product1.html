@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cherry Cake Shop</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f3e6;
+      color: #141313;
+  
+    }
+    header {
+      background: #7b3f00;
+      color: #fff;
+      text-align: center;
+      padding: 5px;
+      font-size: 14px;
+    
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #f8e0b2;
+      padding: 10px 5%;
+    }
+    nav .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #7b3f00;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    nav ul li {
+      display: inline;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+       
+.search-cart{
+    display:flex;
+    gap:12px;
+    align-items:center;
+  }
+
+
+    /* Banner */
+    .banner {
+      text-align: center;
+      background: linear-gradient(to right, #5a0a7a, #c55dcf);
+      color: #fff;
+      padding: 40px 80px;
+      image-orientation: right;
+      display: inline-flex
+    }
+    .banner-text{
+      max-width: 50%;
+      text-align: center;
+      height: auto;
+    }
+    .banner-text h3 {
+      color: orangered;
+    margin-bottom: 10px;
+      font-size: 22px
+      
+    }
+    .banner img{
+      max-width: 200px;
+      border-radius: 10px;
+      margin-left: 700px;
+      height: auto;
+      display:inline-flex
+    }
+    /* Products Grid */
+    .products, .featured {
+      padding: 40px 5%;
+      text-align: center;
+    }
+    .products h3, .featured h3 {
+      margin-bottom: 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 60px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease;
+    }
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+    .card p {
+      padding: 10px;
+      margin: 0;
+      font-weight: bold;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    /* Flavour tags */
+    .flavours {
+      text-align: center;
+      margin: 30px 0;
+    }
+    .flavours button {
+      background: green;
+      color: #fff;
+      border: none;
+      padding: 8px 15px;
+      margin: 5px;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+    .flavours button:hover {
+      background: #333;
+    }
+    /* Info Section */
+    .info {
+      display: flex;
+      justify-content: space-around;
+      padding: 30px 5%;
+      text-align: center;
+    }
+    .info div {
+      max-width: 250px;
+    }
+    .info-h1 {
+      padding: 40px 5%;
+      text-align: center;
+    }
+    .info-h1 {
+      margin-bottom: 20px;}
+
+    .info-h1{
+      text-align: center;
+    }
+    /* Footer */
+    footer {
+      background: #7b3f00;
+      color: #fff;
+      padding: 20px 5%;
+    }
+    footer .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    footer a {
+      color: #fff;
+      text-decoration: none;
+      display: block;
+      margin: 5px 0;
+    }
+    footer .social {
+      margin-top: 15px;
+    }
+    footer .social a {
+      margin-right: 10px;
+      font-size: 20px;
+      text-decoration: none;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    Welcome To Our Shop. Kindly Note, Currently We Delivery To All Locations. Thank You For Your Love And Support.
+  </header>
+
+  <nav>
+    <div class="logo">
+      <img src="cake-logo.jpg" width="50" height="50" alt="cake-logo">
+    </div>
+    <ul>
+      <li><a href="Product1.html">Products</a></li>
+      <li><a href="About Us .html">About Us</a></li>
+      <li><a href="log-spl cakes.html">Special Cakes</a></li>
+      <li><a href="snacksitem.html">Snacks</a></li>
+      <li><a href="Contact us.html">Contact Us</a></li>
+    </ul>
+
+ <div class="search-cart">
+        <input type="text" placeholder="Search..." style="padding:8px 10px;border-radius:20px;border:1px solid rgba(0,0,0,0.08);font-size:14px">
+        <div style="display:flex;gap:8px;align-items:center">
+         <a href="login page.html"> <span title="account" style="font-size:18px">👤</span></a>
+         <a href="input.html"> <span title="cart" style="font-size:18px">🛒</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+      
+  </nav>
+
+  <section class="banner">
+    <div class="banner-text">
+      <h3>Include In Sweet Bliss</h3>
+      <h2>Celebrate The Season with our <br>Exclusive Flavour</h2>
+    </div>
+    <img src="dll cake2 - Copy.jpg">
+  </section>
+
+  <section class="products">
+    <h3>Satisfy Your Cake Carving In A Flash!</h3>
+    <div class="grid">
+      <div class="card"><a href="Pastries.html"><img src="cake12 - Copy.jpg" alt=""><p>Pastries</p></a></div>
+      <div class="card"><a href="Pastries.html"><img src="cake11 - Copy.jpg" alt=""><p>Nuts Cake</p></div>
+      <div class="card"><a href="Pastries.html"><img src="cake10.jpg" alt=""><p>Tea Cake</p></a></div>
+      <div class="card"><a href="Pastries.html"><img src="cake9.jpg" alt=""><p>Brownies</p></a></div>
+      <div class="card"><a href="Pastries.html"><img src="cake8.jpg" alt=""><p>Choco Cake</p></a></div>
+      <div class="card"><a href="Pastries.html"><img src="cake7.jpg" alt=""><p>Brownies</p></a></div>
+      <div class="card"><a href="Pastries.html"><img src="cake6.jpg" alt=""><p>Cheesecake</p></a></div>
+      <div class="card"><a href="Pastries.html"><img src="cake5.jpg" alt=""><p>White Forest</p></a></div>
+    </div>
+  </section>
+
+  
+  <div class="flavours">
+    <h3>Experience Our Flavours</h3>
+  <p>Buy cakes Online with a world of Flavour At your Fingertips</p>
+    <button>Chocolate</button>
+    <button>Black Forest</button>
+    <button>Blueberry</button>
+    <button>Butterscotch</button>
+    <button>Red Velvet</button>
+    <button>White Forest</button>
+  </div>
+
+  <section class="featured">
+    
+    <div class="grid">
+      <div class="card"><img src="CAKE F5.jpg" alt=""><p>Butterscotch Cake</p></div>
+      <div class="card"><img src="CAKE_F4-removebg-preview - Copy - Copy - Copy - Copy - Copy.png" alt=""><p>Red Velvet</p></div>
+      <div class="card"><img src="CAKE F1.jpg" alt=""><p>Chocolate Cake</p></div>
+      <div class="card"><img src="CAKE F2 - Copy.jpg" alt=""><p>Red Velvet</p></div>
+    </div>
+  </section>
+  <div class="info-h1">
+      <h3>Why Choose Our Freshly Baked Cakes In Online?</h3>
+    <p>Our Cakes Have Been Serving Our Guests With The Best Quality Treats, Traditionally Made And Presented With Care.</p>
+    </div>
+
+  <section class="info">
+    
+    <div>
+      <h4>100% Freshly Baked</h4>
+      <p>Our Cakes Are Freshly Prepared Every Day From Our Personalized Home Oven.</p>
+    </div>
+    <div>
+      <h4>Committed To Quality</h4>
+      <p>We Prioritize Quality From Our Ingredients To Our Kitchen Operations.</p>
+    </div>
+    <div>
+      <h4>No Added Preservatives</h4>
+      <p>Our Cakes Are Freshly Prepared Based On Requirements Without Preservatives.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <img src="cake-logo.jpg">
+      <div>
+        <h4>Online Shopping</h4>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">About Us</a>
+        <a href="#">Special Cake</a>
+        <a href="#">Snacks</a>
+        <a href="#">Contact</a>
+      </div>
+      <div>
+        <h4>Useful Links</h4>
+        <a href="#">T&C</a>
+        <a href="#">Booking</a>
+        <a href="#">Cancellation</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Return / Refunds</a>
+        <a href="#">Payments</a>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <p>Manek Ratna, 3rd Floor, Block No: 304,<br>
+          Riya Arcade, Zakeria Road, Malad (West),<br>
+          Mumbai, India - 400064</p>
+        <p>📞 +91 8879438031</p>
+        <p>📧 info@cakeshop.com</p>
+      </div>
+    </div>
+    <div class="social">
+      
+    </div>
+    <p style="text-align:center; margin-top:20px;">© 2021-2025 www.Cakeshop.Com All Rights Reserved.
+      <a href="#">📘📸🐦</a>
+    
+  </footer>
+
+</body>
+</html>

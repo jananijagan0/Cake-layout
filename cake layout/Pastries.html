@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Product — Cherry Cake</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --brown:#6b3b25;
+    --brown-dark:#4f2b1a;
+    --cream:#f3e2c8;
+    --accent:#d6c86f;
+    --olive:#75723e;
+    --muted:#b79f62;
+    --card:#fff6eb;
+    --max-width:1100px;
+    --radius:6px;
+  }
+
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family: "Roboto", system-ui, Arial, sans-serif;
+    background:var(--cream);
+    color:#2b2b2b;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  /* top announcement */
+  .topbar{
+    background:var(--brown);
+    color:#fff;
+    text-align:center;
+    padding:8px 12px;
+    font-size:13px;
+  }
+
+  header{
+    background:var(--cream);
+    border-bottom:1px solid rgba(0,0,0,0.06);
+    box-shadow: 0 2px 0 rgba(0,0,0,0.02);
+  }
+  .navwrap{
+    max-width:var(--max-width);
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    gap:18px;
+    padding:18px 16px;
+  }
+
+  .logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    flex:0 0 auto;
+  }
+  .logo img{width:56px;height:56px;object-fit:contain;border-radius:8px}
+  .brand{
+    font-family:"Playfair Display", serif;
+    font-weight:700;
+    color:var(--brown-dark);
+    font-size:20px;
+  }
+
+  nav{flex:1}
+  .nav-links{
+    display:flex;
+    gap:18px;
+    align-items:center;
+    font-weight:500;
+    font-size:14px;
+  }
+  .nav-links a {text-decoration:none;color:#433826}
+  .search-cart{
+    display:flex;
+    gap:12px;
+    align-items:center;
+  }
+
+  .container{
+    max-width:var(--max-width);
+    margin:24px auto;
+    padding:0 16px;
+  }
+
+  .product-header{
+    text-align:center;
+    margin:6px 0 18px 0;
+    color:var(--brown-dark);
+  }
+  .product-header h2{
+    margin:0;
+    font-family:"Playfair Display",serif;
+    font-size:20px;
+  }
+
+  .product-grid{
+    display:grid;
+    grid-template-columns: 420px 1fr;
+    gap:28px;
+    align-items:start;
+    background:transparent;
+  }
+
+  /* Left image card */
+  .img-card{
+    background:var(--card);
+    padding:14px;
+    border-radius:8px;
+    border:1px solid rgba(0,0,0,0.04);
+  }
+  .img-card img{
+    width:100%;
+    height:360px;
+    object-fit:cover;
+    display:block;
+    border-radius:6px;
+  }
+
+  /* Right details */
+  .details{
+    padding-top:6px;
+  }
+  .title{
+    font-family:"Playfair Display",serif;
+    font-size:22px;
+    margin:0 0 8px 0;
+    color:var(--brown-dark);
+  }
+  .meta{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    color:var(--olive);
+    font-size:14px;
+    margin-bottom:12px;
+  }
+  .prep{
+    background:#f6e8b9;
+    padding:8px 10px;
+    border-radius:6px;
+    display:inline-block;
+    margin-bottom:12px;
+    font-size:13px;
+  }
+
+  .price{
+    color:#b02a2a;
+    font-weight:700;
+    margin:8px 0;
+    font-size:18px;
+  }
+
+  label{display:block;font-size:13px;margin:10px 0 6px 0}
+  select, textarea, input[type="text"]{
+    width:100%;
+    padding:10px 12px;
+    border-radius:6px;
+    border:1px solid rgba(0,0,0,0.08);
+    background:#fff;
+    font-size:14px;
+  }
+  textarea{min-height:100px;resize:vertical}
+
+  .ctas{
+    margin-top:14px;
+    display:flex;
+    gap:12px;
+  }
+  .btn{
+    padding:10px 18px;
+    border-radius:20px;
+    border:none;
+    cursor:pointer;
+    font-weight:600;
+    font-size:14px;
+  }
+  .btn-add{
+    background:#7b7e3a;
+    color:#fff;
+  }
+  .btn-buy{
+    background:var(--brown);
+    color:#fff;
+  }
+
+  /* Reviews + related */
+  .reviews{
+    font-size:14px;
+    color:#6d6050;
+    text-align: left;
+  }
+  .divider{
+    height:1px;
+    background:rgba(0,0,0,0.06);
+    margin:18px 0;
+    margin-left: auto;
+  }
+
+  
+  .related h3{margin:0 0 12px 0;color:var(--brown-dark);font-family:"Playfair Display",serif}
+  .related-row{
+    display:flex;
+    gap:12px;
+    overflow:hidden;
+  }
+  .related-item{
+    flex:0 0 24%;
+    background:var(--card);
+    padding:8px;
+    border-radius:6px;
+    text-align:center;
+  }
+  .related-item img{
+    width:100%;
+    height:100px;
+    object-fit:cover;
+    border-radius:6px;
+  }
+  .related-item p{margin:0 0 0 0;
+    font-size:13px;
+    color:black}
+
+  /* Footer */
+    footer {
+      background: #7b3f00;
+      color: #fff;
+      padding: 20px 5%;
+    }
+    footer .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    footer a {
+      color: #fff;
+      text-decoration: none;
+      display: block;
+      margin: 5px 0;
+    }
+    footer .social {
+      margin-top: 15px;
+    }
+    footer .social a {
+      margin-right: 10px;
+      font-size: 20px;
+      text-decoration: none;
+      color: #fff;
+    }
+</style>
+</head>
+<body>
+
+  <div class="topbar">Welcome To Our Shop. Kindly Note, Currently We Delivery To All Location! Thank You For Your Love And Support.</div>
+
+  <header>
+    <div class="navwrap">
+      <div class="logo">
+        <img src="cake-logo.jpg" width="120" height="100" alt="logo">
+        
+      </div>
+
+      <nav>
+        <div class="nav-links">
+          <a href="Product1.html">PRODUCTS</a>
+          <a href="About Us .html">ABOUT US</a>
+          <a href="log-spl cakes.html">SPECIAL CAKES</a>
+          <a href="snacksitem.html">SNACKS</a>
+          <a href="Contact us.html">CONTACT US</a>
+        </div>
+      </nav>
+
+      <div class="search-cart">
+        <input type="text" placeholder="Search..." style="padding:8px 10px;border-radius:20px;border:1px solid rgba(0,0,0,0.08);font-size:14px">
+        <div style="display:flex;gap:8px;align-items:center">
+          <a href="login page.html"><span title="account" style="font-size:18px">👤</span></a>
+         <a href="input.html"><span title="cart" style="font-size:18px">🛒</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="product-header">
+      <h2>Pastries</h2>
+    </div>
+
+    <section class="product-grid" aria-label="Product detail">
+      <div class="img-card">
+        <img src="CAKE F5.jpg" alt="White forest cake">
+      </div>
+
+      <div class="details">
+        <h1 class="title">White Forest Cake</h1>
+
+        <div class="meta">
+          <span>📍 Same Day Delivery</span>
+        </div>
+
+        <div class="prep">Min Preparation Time : 6 Hours</div>
+
+        <div class="price">Rs.800</div>
+
+        <label for="weight">Weight</label>
+        <select id="weight" name="weight">
+          <option>1kg (Round)</option>
+          <option>1.5kg (Round)</option>
+          <option>2kg (Round)</option>
+        </select>
+
+        <label for="message">Message On The Cake</label>
+        <textarea id="message" placeholder="Message"></textarea>
+
+        <div class="ctas">
+          <button class="btn btn-add">Add Cart</button>
+          <button class="btn btn-buy">Buy Now</button>
+        </div>
+
+        <div class="reviews">
+          <div style="margin-top:12px">
+        <p>Reviews</p>
+            <span>★ ★ ★ ☆ ☆</span>
+            <span style="margin-left:8px;color:#6d6050">0 Reviews / Write A Review</span>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="related">
+          <h3>Related Items</h3>
+          <hr>
+          <div class="related-row" role="list">
+            <div class="related-item" role="listitem">
+              <img src="bd cake.jpg" alt="">
+              <p>Pink Anniversary Cake</p>
+            </div>
+            <div class="related-item" role="listitem">
+              <img src="bd cake1 - Copy.jpg" alt="">
+              <p>Kids Theme Cake</p>
+            </div>
+            <div class="related-item" role="listitem">
+              <img src="anni cake.jpg" alt="">
+              <p>Birthday Cake</p>
+            </div>
+            <div class="related-item" role="listitem">
+              <img src="50 cake.jpg" alt="">
+              <p>Classic Floral Cake</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <img src="cake-logo.jpg">
+      <div>
+        <h4>Online Shopping</h4>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">About Us</a>
+        <a href="#">Special Cake</a>
+        <a href="#">Snacks</a>
+        <a href="#">Contact</a>
+      </div>
+      <div>
+        <h4>Useful Links</h4>
+        <a href="#">T&C</a>
+        <a href="#">Booking</a>
+        <a href="#">Cancellation</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Return / Refunds</a>
+        <a href="#">Payments</a>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <p>Manek Ratna, 3rd Floor, Block No: 304,<br>
+          Riya Arcade, Zakeria Road, Malad (West),<br>
+          Mumbai, India - 400064</p>
+        <p>📞 +91 8879438031</p>
+        <p>📧 info@cakeshop.com</p>
+      </div>
+    </div>
+    <div class="social">
+      
+    </div>
+    <p style="text-align:center; margin-top:20px;">© 2021-2025 www.Cakeshop.Com All Rights Reserved.
+      <a href="#">📘📸🐦</a>
+    
+  </footer>
+
+</body>
+</html>
+
+      
+      
